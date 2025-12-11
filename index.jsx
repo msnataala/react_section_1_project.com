@@ -10,7 +10,9 @@ root.render(
             <li>Selling of sewing materials</li>
             <li>Cafe services</li>
             <li>Software development</li>
-            <li>Computer Hardware maintenance and software installation</li>
+            <li>Computer Hardware maintenance</li>
+            <li>software installation</li>
+
         </ul>
     </main>
 )
